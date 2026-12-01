@@ -40,8 +40,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/libsdl-org/SDL.git
-        tag: release-3.4.20
-        commit: f00dc919ca35b9756316e86c4777392de442f9b2
+        tag: release-3.4.22
+        commit: 4efb4a0d95e8187a77f2574d197e6843e483c5bf
         x-checker-data:
           type: git
           tag-pattern: ^release-([\d.]+)$
@@ -54,8 +54,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/libsdl-org/SDL_image.git
-        tag: release-3.4.8
-        commit: 0891fc30428b518e7d018677bd6fa95c1a50f4c6
+        tag: release-3.4.10
+        commit: 9c8724d8d375b5576571ab1da7dd4ae384406308
         x-checker-data:
           type: git
           tag-pattern: ^release-([\d.]+)$
