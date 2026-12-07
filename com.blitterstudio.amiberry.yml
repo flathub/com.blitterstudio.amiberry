@@ -17,8 +17,9 @@ finish-args:
   - --share=network
   # Allow bluetooth (e.g. controllers)
   - --allow=bluetooth
-  # Play sounds using PulseAudio
+  # Play sounds using PipeWire or PulseAudio
   - --socket=pulseaudio
+  - --filesystem=xdg-run/pipewire-0
   # Filesystem access
   - --filesystem=host
 cleanup:
