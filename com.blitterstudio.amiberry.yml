@@ -15,8 +15,6 @@ finish-args:
   - --socket=fallback-x11
   # Needs to talk to the network:
   - --share=network
-  # Allow bluetooth (e.g. controllers)
-  - --allow=bluetooth
   # Play sounds using PipeWire or PulseAudio
   - --socket=pulseaudio
   - --filesystem=xdg-run/pipewire-0:ro
