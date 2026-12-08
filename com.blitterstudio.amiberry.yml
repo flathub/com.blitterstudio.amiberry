@@ -19,7 +19,7 @@ finish-args:
   - --allow=bluetooth
   # Play sounds using PipeWire or PulseAudio
   - --socket=pulseaudio
-  - --filesystem=xdg-run/pipewire-0
+  - --filesystem=xdg-run/pipewire-0:ro
   # Filesystem access
   - --filesystem=host
 cleanup:
