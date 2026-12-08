@@ -31,6 +31,7 @@ cleanup:
   - '*.a'
 
 modules:
+  # The runtime's own SDL3 is built without the KMSDRM video and ALSA audio drivers
   - name: sdl3
     buildsystem: cmake-ninja
     config-opts:
@@ -41,20 +42,6 @@ modules:
         url: https://github.com/libsdl-org/SDL.git
         tag: release-3.4.22
         commit: 4efb4a0d95e8187a77f2574d197e6843e483c5bf
-        x-checker-data:
-          type: git
-          tag-pattern: ^release-([\d.]+)$
-
-  - name: sdl3-image
-    buildsystem: cmake-ninja
-    config-opts:
-      - -DCMAKE_BUILD_TYPE=Release
-      - -DSDL3IMAGE_INSTALL=ON
-    sources:
-      - type: git
-        url: https://github.com/libsdl-org/SDL_image.git
-        tag: release-3.4.10
-        commit: 9c8724d8d375b5576571ab1da7dd4ae384406308
         x-checker-data:
           type: git
           tag-pattern: ^release-([\d.]+)$
