@@ -19,6 +19,8 @@ finish-args:
   - --allow=bluetooth
   # Play sounds using PulseAudio
   - --socket=pulseaudio
+  # Native file pickers via the File portal
+  - --talk-name=org.freedesktop.portal.File
   # Filesystem access
   - --filesystem=host
 cleanup:
