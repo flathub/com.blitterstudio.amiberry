@@ -117,8 +117,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/BlitterStudio/amiberry
-        tag: v8.6.0
-        commit: 6f4ba1acf6576f2b7f9504be7e5fd76686b4b6ca
+        tag: v8.6.1
+        commit: 549685f533b2299afde8d07da67396fa366ac68d
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
